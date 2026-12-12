@@ -134,8 +134,8 @@ h3 {
 
 section div{
     display: grid;
-    grid-template-columns: .5fr 2fr 1fr 2fr .5fr;
-    grid-template-rows: 1fr 2fr .5fr 2fr 1fr;
+    grid-template-columns: .5fr 4fr 1fr 4fr .5fr;
+    grid-template-rows: .5fr 4fr .5fr 4fr .5fr;
 }
 #soft_peanut_butter{
     grid-column: 2/3;
