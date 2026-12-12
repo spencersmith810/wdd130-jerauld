@@ -132,6 +132,31 @@ h3 {
     text-decoration: none;
 }
 
+section div{
+    display: grid;
+    grid-template-columns: .5fr 2fr 1fr 2fr .5fr;
+    grid-template-rows: 1fr 2fr .5fr 2fr 1fr;
+}
+#soft_peanut_butter{
+    grid-column: 2/3;
+    grid-row: 4/5;
+}
+
+#classic_chocolate{
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+
+#soft_oatmeal{
+    grid-column: 4/5;
+    grid-row: 2/3;
+}
+
+#lemon_sugar{
+    grid-column: 4/5;
+    grid-row: 4/5;
+}
+
 .button:hover,
 .button:focus {
     background-color: var(--brown);
@@ -173,6 +198,8 @@ h3 {
         padding: 3rem 6%;
     }
 }
+
+
 
 @media (prefers-reduced-motion: reduce) {
     *,
